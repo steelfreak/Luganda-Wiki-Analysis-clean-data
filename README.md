@@ -290,6 +290,7 @@ NB:
 ---
 
 ## References & Research Links
+* [Luganda Wikipdedia Data Dumps: The Original XML files](https://dumps.wikimedia.org/lgwiki/20260901/)
 
 * [Research: Knowledge Gaps Index / Measurement / Content](https://meta.wikimedia.org/wiki/Research:Knowledge_Gaps_Index/Measurement/Content)
 * [Research: Page view](https://meta.wikimedia.org/wiki/Research:Page_view)
